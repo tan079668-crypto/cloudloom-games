@@ -47,7 +47,8 @@ galleries.forEach((gallery, index) => {
     lightbox.showModal();
     select(gallery, gallery.current);
   });
-  select(gallery, 0);
+  const initial = gallery.tabs.findIndex(tab => tab.getAttribute('aria-pressed') === 'true');
+  select(gallery, initial < 0 ? 0 : initial);
 });
 
 document.getElementById('close').onclick = () => lightbox.close();
