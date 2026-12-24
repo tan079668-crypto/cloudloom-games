@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07105c">
+  <title>一城起三国 · 网页试玩 | 云中造梦</title>
+  <meta name="description" content="《一城起三国》早期网页原型试玩：三国城主经营试玩版、三国夺军虎牢关、挂机三国一夫当关。正式版为 Unity 竖屏游戏，TapTap 审核中。">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <style>
+    @font-face{font-family:Bloom;src:url(../../assets/bloom.woff2) format('woff2');font-display:swap;font-weight:700}
+    @font-face{font-family:Cloud;src:url(../../assets/cloud.woff2) format('woff2');font-display:swap;font-weight:700}
+    *{box-sizing:border-box}
+    :root{--ink:#12295b;--mist:#f2f7ff;--gold:#ffd769;--teal:#1c6d70}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--mist);color:var(--ink);font:1rem/1.8 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%;height:auto}
+    h1,h2,h3,p{margin:0}
+    .wrap{width:min(88%,1080px);margin:auto}
+    .hero{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(430px,52vw,600px);background:#07104a;color:#fff;display:flex;align-items:flex-end}
+    .hero-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+    .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#061241dd 0,#061241a8 42%,#06124122 76%,#06124155 100%),linear-gradient(transparent 55%,#061241e6)}
+    .hero .wrap{padding:32px 0 46px}
+    .back{display:inline-flex;align-items:center;gap:10px;font:700 1rem Cloud,sans-serif;letter-spacing:.06em;color:#e6f3ff;margin-bottom:clamp(34px,7vw,62px)}
+    .back img{width:36px;height:36px;border-radius:30%;box-shadow:0 0 0 1px #fff4}
+    .back:hover{color:var(--gold)}
+    .eyebrow{color:var(--gold);font:700 .76rem/1.6 Cloud,sans-serif;letter-spacing:.16em}
+    h1{font-family:Bloom,Cloud,sans-serif;font-size:clamp(2.9rem,7.5vw,6rem);line-height:1.15;letter-spacing:.03em;margin:10px 0 14px;text-shadow:0 .06em .2em #00094388}
+    .lead{max-width:39em;font-size:1.08rem;line-height:1.95;color:#e5f0ff;text-wrap:pretty}
+    .status{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+    .badge{padding:4px 12px;border:1px solid #ffffff55;border-radius:999px;background:#ffffff14;color:#eef6ff;font-size:.78rem;font-weight:600;line-height:1.55}
+    .badge.gold{border-color:#ffd76988;color:#ffe7a5;background:#ffd7691c}
+    main{padding:clamp(44px,5vw,74px) 0 30px}
+    .intro{max-width:50em;color:#43597a;font-size:1.02rem;line-height:1.95;margin-bottom:28px}
+    .intro strong{color:#193f4a}
+    .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .card{display:flex;flex-direction:column;padding:25px 23px 23px;border:1px solid #d7e5f6;border-radius:22px;background:#fff;box-shadow:0 18px 38px -26px #17468185}
+    .no{color:#2e63b5;font:700 .76rem/1.5 Cloud,sans-serif;letter-spacing:.15em}
+    .card h2{font-family:Bloom,Cloud,sans-serif;font-size:1.42rem;line-height:1.4;margin:8px 0 10px;color:#173f4a}
+    .card p{font-size:.92rem;line-height:1.85;color:#536885;flex:1}
+    .card ul{margin:12px 0 19px;padding:0;list-style:none;color:#536885;font-size:.84rem;line-height:1.8}
+    .card li:before{content:"✦ ";color:#2f8987}
+    .play{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 16px;border-radius:999px;background:#204bb9;color:#fff;font:700 .93rem/1.4 Cloud,sans-serif;letter-spacing:.02em;box-shadow:0 8px 18px #0d347f2a;transition:background .2s,transform .2s}
+    .play:hover{background:#173c9b;transform:translateY(-2px)}
+    .size{display:block;margin-top:9px;color:#8193aa;font-size:.76rem}
+    .after{margin-top:26px;padding:22px 24px;border-radius:18px;background:#eaf3ff;color:#3e577c;font-size:.92rem;line-height:1.9}
+    .after p{margin-bottom:12px}
+    .links{display:flex;flex-wrap:wrap;gap:12px 22px;font-weight:600}
+    .links a{color:var(--teal);border-bottom:1px dotted #79b3af;padding-bottom:2px}
+    .links a:hover{border-bottom-style:solid;color:#113f48}
+    footer{padding:25px 0 30px;color:#7589a8;font-size:.82rem}
+    footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 20px}
+    footer a:hover{color:#1c6d70}
+    @media(max-width:850px){.cards{grid-template-columns:1fr}.card p{flex:none}.hero{min-height:500px}.hero::after{background:linear-gradient(90deg,#061241da,#06124180 70%,#06124145),linear-gradient(transparent 40%,#061241e8)}}
+    @media(max-width:520px){.hero{min-height:540px}.hero-bg{object-position:64% center}.lead{font-size:.96rem}.card{padding:21px 19px 20px}.after{padding:18px}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-bg" src="../../assets/yicheng-promo.webp" width="1440" height="810" alt="一城起三国：五虎上将守护山城">
+    <div class="wrap">
+      <a class="back" href="../../"><img src="../../assets/logo.webp" width="36" height="36" alt="">云中造梦</a>
+      <div class="eyebrow">ONE CITY · THREE KINGDOMS / WEB PROTOTYPES</div>
+      <h1>一城起三国</h1>
+      <p class="lead">从一座破城到一方霸业。这里保留了三份早期网页原型，打开就能在浏览器里试玩——从城建经营、虎牢关夺军，到挂机成长。</p>
+      <div class="status">
+        <span class="badge gold">正式版 TapTap · 审核中</span>
+        <span class="badge">Unity 竖屏版</span>
+        <span class="badge">包体优化后计划上线微信小程序</span>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <p class="intro"><strong>关于网页试玩：</strong>下方三份原型对应《一城起三国》在玩法与数值上的早期探索，均为独立 HTML 文件，电脑浏览器体验更佳，首次打开可能需要等待几秒。它们与 Unity 正式版分开存档。从玩法、数值到 Unity 实现、广告接入与上架，均由主理人独立打通；正式版加入了五将、四兵种、主城经营、实时战、梦魇与世界首领。</p>
+      <div class="cards">
+        <article class="card">
+          <span class="no">01 / CITY</span>
+          <h2>三国城主 · 经营试玩版</h2>
+          <p>竖屏经营与征战原型：从破城起步，经营城建、屯田招贤、积累资源，再带领武将出征。适合想看经营节奏与资源循环的玩家。</p>
+          <ul><li>城建与资源经营</li><li>武将招募与出征</li><li>竖屏经营线原型</li></ul>
+          <a class="play" href="city.html" target="_blank" rel="noopener">打开试玩 <span aria-hidden="true">↗</span></a>
+          <span class="size">约 4.5 MB · 已优化加载</span>
+        </article>
+        <article class="card">
+          <span class="no">02 / BATTLE</span>
+          <h2>三国 · 夺军 — 虎牢关</h2>
+          <p>横屏动作肉鸽原型：任选赵云、关羽或诸葛亮出战，在五分钟内依次迎战华雄、张辽、吕布；选策、招降、夺技，叠出自己的流派。</p>
+          <ul><li>三个主将、三套战法</li><li>招降 / 夺技 / 夺军三选一</li><li>五分钟 Boss 连战</li></ul>
+          <a class="play" href="battle.html" target="_blank" rel="noopener">打开试玩 <span aria-hidden="true">↗</span></a>
+          <span class="size">约 2.4 MB · 推荐横屏桌面体验</span>
+        </article>
+        <article class="card">
+          <span class="no">03 / IDLE</span>
+          <h2>挂机三国 · 一夫当关</h2>
+          <p>竖屏挂机成长原型：自动巡城、积累战力，招募武将、搭配战法与神兵，用宝箱和自动战斗持续推进。</p>
+          <ul><li>挂机与自动战斗</li><li>武将、战法、神兵</li><li>轻量成长循环</li></ul>
+          <a class="play" href="idle.html" target="_blank" rel="noopener">打开试玩 <span aria-hidden="true">↗</span></a>
+          <span class="size">约 2.9 MB · 手机也可打开</span>
+        </article>
+      </div>
+      <div class="after">
+        <p>正式版《一城起三国》以 Unity 竖屏开发，正在 TapTap 审核中；Android 包体约 74MB，我们会在优化后上线微信小程序。想先看玩法与数值拆解，可以回到官网观看讲解视频，或试玩网页原型。</p>
+        <div class="links">
+          <a href="../../#games">← 返回游戏作品</a>
+          <a href="../../#video-yicheng">看玩法与数值讲解</a>
+          <a href="../../#pipeline">了解开发全链路</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© 云中造梦 · Cloudloom Games</span>
+      <a href="../../">tan079668-crypto.github.io/cloudloom-games</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -4,8 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#07105c">
-  <title>云中造梦 · Cloudloom Games</title>
-  <meta name="description" content="云中造梦独立游戏工作室官网。走进《萤绒物语》的灯蕨林，认识会变身的森林伙伴，看看合成与塔防怎样碰撞出新玩法。">
+  <title>云中造梦 · Cloudloom Games — 萤绒物语 / 一城起三国</title>
+  <meta name="description" content="云中造梦（Cloudloom Games）主理人独立打通 AI 全链路：以 ChatGPT 6.3 Astra 为协作工具、Unity 为引擎，完成《萤绒物语》《一城起三国》两款 IAA 游戏的玩法、数值、程序、美术到广告接入与上架。">
+  <meta property="og:title" content="云中造梦 · Cloudloom Games">
+  <meta property="og:description" content="两款 IAA 游戏《萤绒物语》《一城起三国》：AI 原生、玩法与数值并重，从广告接入到上架全链路。">
+  <meta property="og:image" content="https://tan079668-crypto.github.io/cloudloom-games/assets/sky.webp">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="preload" as="image" href="assets/sky.webp">
   <link rel="preload" as="font" type="font/woff2" href="assets/bloom.woff2" crossorigin>
@@ -23,6 +26,8 @@
       <nav aria-label="主导航">
         <a href="#home" aria-current="location">首页</a>
         <a href="#games">游戏作品</a>
+        <a href="#videos">讲解视频</a>
+        <a href="#pipeline">开发能力</a>
         <a href="#about">关于我们</a>
       </nav>
     </div>
@@ -32,6 +37,7 @@
         <div lang="en" class="english">Cloudloom Games</div>
       </div>
       <p>以云为伴，以梦为舟。</p>
+      <div class="hero-note">主理人独立打通 AI 全链路　·　ChatGPT 6.3 Astra × Unity</div>
       <a class="primary" href="#games">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
           <path d="M7 5.5c-3 0-4.1 2.4-4.7 6.3l-.8 5c-.5 3.3 2.4 4.2 4.3 2.1l2.5-3h7.4l2.5 3c1.9 2.1 4.8 1.2 4.3-2.1l-.8-5c-.6-3.9-1.7-6.3-4.7-6.3h-2.5c-1.6 1-3.4 1-5 0Z"/><path d="M5.6 11h4M7.6 9v4M15.1 12h.1M18 10h.1"/>
@@ -47,25 +53,83 @@
   <main>
     <section id="games" class="games" aria-labelledby="works-heading">
       <h2 id="works-heading" class="section-title">游戏作品</h2>
-      <div class="showcase wrap">
+      <p class="section-sub">两款 IAA 游戏，从玩法与数值出发，一直做到上线平台。</p>
+
+      <div class="showcase wrap" data-gallery="yingrong">
         <div class="story">
           <div class="game-title">
             <img width="94" height="94" src="assets/icon.webp" alt="火芽">
             <div><h3>萤绒物语</h3><p>合成塔防　·　策略养成</p></div>
           </div>
+          <div class="game-badges" aria-label="上线状态">
+            <span class="badge live">TapTap 已上线</span>
+            <span class="badge pending">微信小程序 · 备案审核中</span>
+            <span class="badge">IAA · ChatGPT 6.3 Astra × Unity</span>
+          </div>
           <p class="description">灯蕨林的夜晚亮起了点点萤火，怪潮也悄悄靠近。和火芽、霜铃一起守住母巢吧！把同星伙伴合在一起，看看它会变成什么模样。</p>
-          <div class="controls" role="group" aria-label="选择实机画面">
+          <ul class="stat-row" aria-label="数值亮点">
+            <li><b>2,400</b><span>主线关卡</span></li>
+            <li><b>9</b><span>类激励广告位</span></li>
+            <li><b>20Hz</b><span>固定步战斗</span></li>
+          </ul>
+          <div class="controls" role="group" aria-label="选择萤绒物语实机画面">
             <button aria-pressed="true" data-image="battle" data-alt="镜藻和伙伴们在林间抵御怪潮" data-detail="召唤伙伴填补空位，留意怪潮，别让它们靠近母巢。">林间守卫</button>
             <button aria-pressed="false" data-image="boon" data-alt="战斗中的三个变异选项" data-detail="怪潮来袭时，从三种变异中选一种。这次选减速，还是让敌人变成帮手？">战斗变异</button>
             <button aria-pressed="false" data-image="party" data-alt="伙伴编队与上阵位置" data-detail="搭配擅长群攻、控制和治疗的伙伴，为下一场战斗安排上阵位置。">出战编队</button>
             <button aria-pressed="false" data-image="growth" data-alt="查看伙伴的升阶与技能" data-detail="收集伙伴碎片，提升等阶，再为它挑选合适的装备。">伙伴成长</button>
             <button aria-pressed="false" data-image="recruit" data-alt="森林中的伙伴招募界面" data-detail="在林间遇见新伙伴，试试它的独特技能能为小队带来什么变化。">林间招募</button>
           </div>
-          <p id="caption" aria-live="polite">召唤伙伴填补空位，留意怪潮，别让它们靠近母巢。</p>
+          <p class="caption" id="caption" aria-live="polite">召唤伙伴填补空位，留意怪潮，别让它们靠近母巢。</p>
+          <div class="game-actions">
+            <a class="play-link" href="https://www.taptap.cn/app/1180967" target="_blank" rel="noopener noreferrer">TapTap 立即试玩 <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#video-yingrong">看玩法与数值讲解 <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
         <div class="viewer">
-          <button id="expand" aria-haspopup="dialog" aria-label="放大实机截图">
-            <img id="shot" src="assets/battle.webp" width="600" height="1067" alt="镜藻和伙伴们在林间抵御怪潮">
+          <button class="expand" id="expand" aria-haspopup="dialog" aria-label="放大萤绒物语实机截图">
+            <img class="shot" id="shot" src="assets/battle.webp" width="600" height="1067" alt="镜藻和伙伴们在林间抵御怪潮">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="showcase wrap" data-gallery="yicheng">
+        <div class="story">
+          <div class="game-title">
+            <img width="94" height="94" src="assets/yicheng-icon.webp" alt="一城起三国">
+            <div><h3>一城起三国</h3><p>三国经营　·　五将策略　·　IAA</p></div>
+          </div>
+          <div class="game-badges" aria-label="上线状态">
+            <span class="badge pending">TapTap · 审核中</span>
+            <span class="badge">网页原型可试玩</span>
+            <span class="badge">微信小程序 · 包体优化中</span>
+            <span class="badge">IAA · ChatGPT 6.3 Astra × Unity</span>
+          </div>
+          <p class="description">从一座破城起家，招贤、屯田、练兵、扩城。五名主将、四类兵种，从 3,600 个主线关号一路打到梦魇与世界首领——每一个资源选择，都会在下一场战斗里给出答案。</p>
+          <ul class="stat-row" aria-label="数值亮点">
+            <li><b>3,600</b><span>主线关号 · 450 守将战</span></li>
+            <li><b>150</b><span>级主城上限</span></li>
+            <li><b>9</b><span>个激励位 · 7 个计数器</span></li>
+          </ul>
+          <div class="controls" role="group" aria-label="选择一城起三国实机画面">
+            <button aria-pressed="true" data-image="yicheng-city" data-ratio="tall" data-alt="长风城主城经营界面" data-detail="从 1 级破城到 150 级主城：建筑、营地、工匠与离线产出互相咬合，每一次扩城都要在推图进度和城建节奏间做取舍。">长风城</button>
+            <button aria-pressed="false" data-image="yicheng-battle" data-ratio="tall" data-alt="五将和四兵种在战场上的实时战斗" data-detail="五将 + 四兵种实时对战，技能、破招与战损共同决定胜负；步兵、弓手、骑兵、重甲兵训练 32–95 秒，撤回与补员都影响下一战。">战场无双</button>
+            <button aria-pressed="false" data-image="yicheng-heroes" data-ratio="tall" data-alt="一城起三国武将养成界面" data-detail="武将、星级、装备与羁绊构成多条成长线；军势最高 +54%，让面板、加成与实战表现相互校验。">武将养成</button>
+            <button aria-pressed="false" data-image="yicheng-campaign" data-ratio="tall" data-alt="一城起三国征战出征与关卡选择" data-detail="主线 3,600 个关号、450 场守将战、15 个战区；达到推荐战力 120% 才能破阵，挂机推图与养成形成正反馈。">出征</button>
+            <button aria-pressed="false" data-image="yicheng-boss" data-ratio="tall" data-alt="一城起三国世界首领挑战界面" data-detail="梦魇 250 关五对五、世界首领每日 5 次；每日额度与 9 个激励位（7 个计数器）共同构成 IAA 激励规则。">世界首领</button>
+          </div>
+          <p class="caption" id="caption-yicheng" aria-live="polite">从 1 级破城到 150 级主城：建筑、营地、工匠与离线产出互相咬合，每一次扩城都要在推图进度和城建节奏间做取舍。</p>
+          <div class="game-actions">
+            <a class="play-link" href="play/yicheng/" target="_blank" rel="noopener">网页试玩（早期原型） <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#video-yicheng">看玩法与数值讲解 <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="game-note">正式版为 Unity 竖屏游戏，TapTap 审核中；Android 包体较大，优化后计划上线微信小程序。网页试玩为早期原型，与正式版独立存档。</p>
+        </div>
+        <div class="viewer">
+          <button class="expand" id="expand-yicheng" aria-haspopup="dialog" aria-label="放大一城起三国实机截图">
+            <img class="shot tall" id="shot-yicheng" src="assets/yicheng-city.webp" width="600" height="1133" alt="长风城主城经营界面">
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
               <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
             </svg>
@@ -73,18 +137,101 @@
         </div>
       </div>
     </section>
+
+    <section id="videos" class="videos" aria-labelledby="videos-heading">
+      <div class="wrap">
+        <p class="eyebrow">DEV DIARY · 带配音讲解</p>
+        <h2 id="videos-heading" class="section-title">玩法与数值讲解</h2>
+        <p class="section-sub">两支短片，带普通话配音与中文字幕。看懂一局游戏怎么玩，也看懂数字怎样驱动成长、节奏和 IAA 经济。</p>
+        <div class="video-grid">
+          <article class="video-card" id="video-yingrong">
+            <div class="video-frame">
+              <video controls playsinline preload="metadata" poster="assets/videos/yingrong-explainer.jpg" width="1280" height="720" aria-label="萤绒物语玩法与数值讲解视频">
+                <source src="assets/videos/yingrong-explainer.mp4" type="video/mp4">
+                您的浏览器不支持视频播放，请<a href="assets/videos/yingrong-explainer.mp4">下载观看</a>。
+              </video>
+            </div>
+            <div class="video-copy">
+              <div class="video-eyebrow">01 · 萤绒物语</div>
+              <h3>从合成升星，到一套算得清的 IAA 经济</h3>
+              <p>看一局《萤绒物语》怎样从召唤、合成、变异一路守到结算，再拆开 2,400 关主线、15 种变异、9 类激励位与每日 3 次免费加最多 5 次广告扫荡背后的数值和配额。</p>
+              <div class="video-tags"><span>2,400 关主线</span><span>9 类激励位</span><span>合成升星</span><span>20Hz 固定步</span></div>
+            </div>
+          </article>
+          <article class="video-card" id="video-yicheng">
+            <div class="video-frame">
+              <video controls playsinline preload="metadata" poster="assets/videos/yicheng-explainer.jpg" width="1280" height="720" aria-label="一城起三国玩法与数值讲解视频">
+                <source src="assets/videos/yicheng-explainer.mp4" type="video/mp4">
+                您的浏览器不支持视频播放，请<a href="assets/videos/yicheng-explainer.mp4">下载观看</a>。
+              </video>
+            </div>
+            <div class="video-copy">
+              <div class="video-eyebrow">02 · 一城起三国</div>
+              <h3>一座城的长线：从城建经营，到五将布阵</h3>
+              <p>从主城 150 级的城建节奏，到 3,600 个主线关号、450 场守将战、五将养成与九类激励位——看长线经营、推图与 IAA 激励规则如何互相咬合。</p>
+              <div class="video-tags"><span>3,600 主线关号</span><span>150 级主城</span><span>五将 · 四兵种</span><span>9 个激励位</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="video-note">建议开启声音观看；视频内已加入重点数字与字幕。</p>
+      </div>
+    </section>
+
+    <section id="pipeline" class="pipeline" aria-labelledby="pipeline-heading">
+      <div class="wrap">
+        <p class="eyebrow">AI-NATIVE GAME PIPELINE</p>
+        <h2 id="pipeline-heading" class="section-title">从想法到上线</h2>
+        <p class="section-sub">由主理人主导，独立打通从玩法、数值、程序、美术到广告接入与上架的全链路；ChatGPT 6.3 Astra 是协作工具，Unity 是实现引擎。</p>
+        <div class="pipeline-grid">
+          <article class="pipeline-card">
+            <span class="num">01</span>
+            <h3>玩法与数值</h3>
+            <p>先定核心循环，再用表格、公式和 Python 仿真算清成长、产出、消耗与 IAA 配额。每个重要数字都能被复算、被实测。</p>
+          </article>
+          <article class="pipeline-card">
+            <span class="num">02</span>
+            <h3>AI 原生生产</h3>
+            <p>主理人主导生产，以 ChatGPT 6.3 Astra 协作系统拆解、数值验算、程序编写、美术提示词与测试脚本；一个人也能跑完整条生产链。</p>
+          </article>
+          <article class="pipeline-card">
+            <span class="num">03</span>
+            <h3>Unity 与多引擎</h3>
+            <p>《萤绒物语》《一城起三国》均以 Unity 实现；同一套玩法、数值与工程方法也可以在 Godot、Cocos、UE、Laya 上落地。</p>
+          </article>
+          <article class="pipeline-card">
+            <span class="num">04</span>
+            <h3>广告接入到上架</h3>
+            <p>由主理人从 0 到 1 独立打通：从激励视频设计、奖励幂等、隐私合规，到签名打包、平台提审与上线，让作品真正抵达玩家。</p>
+          </article>
+        </div>
+        <div class="pipeline-strip">
+          <span>由主理人独立打通</span><b>ChatGPT 6.3 Astra × Unity</b>
+          <span>也可交付</span><b>Godot · Cocos · UE · Laya</b>
+        </div>
+      </div>
+    </section>
+
     <section id="about" class="about" aria-labelledby="about-heading">
       <div class="wrap">
         <img loading="lazy" width="100" height="100" src="assets/logo.webp" alt="">
         <h2 id="about-heading" class="section-title">关于我们</h2>
-        <p>我们是云中造梦，一家独立游戏工作室。我们喜欢琢磨轻松有趣的策略玩法，也喜欢给每个小伙伴设计独特的模样。希望你在忙碌间隙打开游戏，总能遇到一点小惊喜。</p>
+        <p>我们是云中造梦，一支 AI 原生的独立游戏小队。主理人独立打通 AI 全链路：以 ChatGPT 6.3 Astra 为协作工具、Unity 为引擎，把脑海里的玩法、数值与角色，做成真正能玩、能上线的小世界。目前《萤绒物语》已在 TapTap 上线，《一城起三国》正在 TapTap 审核中，微信小游戏版本也在路上。</p>
+        <p class="about-call">如果你也喜欢把系统、数值和体验拧成一股绳，欢迎来聊聊。</p>
+        <div class="about-links">
+          <a href="https://github.com/tan079668-crypto/cloudloom-games" target="_blank" rel="noopener noreferrer">GitHub 仓库 <span aria-hidden="true">↗</span></a>
+          <a href="https://hcn0gfjfewt6.feishu.cn/wiki/NXrawae9biQYbGk9DtKcT5wknWh?from=from_copylink" target="_blank" rel="noopener noreferrer">飞书作品集 <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
   </main>
   <footer>
     <div class="wrap footer-inner">
       <span>© 云中造梦 · Cloudloom Games</span>
-      <a href="https://env-00jy77igk2j1-static.normal.cloudstatic.cn/yingrong-privacy.html" rel="noopener noreferrer" target="_blank">《萤绒物语》安卓版隐私政策</a>
+      <div class="footer-links">
+        <a href="https://github.com/tan079668-crypto/cloudloom-games" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+        <a href="https://hcn0gfjfewt6.feishu.cn/wiki/NXrawae9biQYbGk9DtKcT5wknWh?from=from_copylink" target="_blank" rel="noopener noreferrer">飞书作品集</a>
+        <a href="https://env-00jy77igk2j1-static.normal.cloudstatic.cn/yingrong-privacy.html" rel="noopener noreferrer" target="_blank">《萤绒物语》安卓版隐私政策</a>
+      </div>
     </div>
   </footer>
   <dialog id="lightbox" aria-label="实机截图">
