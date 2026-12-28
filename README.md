@@ -1,29 +1,21 @@
 # 云中造梦 · Cloudloom Games
 
-[在线访问官网](https://tan079668-crypto.github.io/cloudloom-games/) · [《萤绒物语》TapTap 试玩](https://www.taptap.cn/app/1180967) · [《一城起三国》Android 正常版 APK](https://github.com/tan079668-crypto/cloudloom-games/releases/download/v0.11.1-android/yicheng-0.11.1-normal.apk)
+[访问官网](https://tan079668-crypto.github.io/cloudloom-games/) · [实机讲解](https://tan079668-crypto.github.io/cloudloom-games/#videos) · [下载试玩](https://tan079668-crypto.github.io/cloudloom-games/#downloads)
 
-云中造梦是一支 AI 原生的独立游戏小队。主理人独立打通 AI 全链路：以 **ChatGPT 6.3 Astra** 为协作工具、**Unity** 为引擎，完成玩法、数值、程序、美术到广告接入与平台上架；同一套设计也可以在 Godot、Cocos、UE、Laya 上实现。
-
-## 当前作品
-
-| 作品 | 类型 | 状态 |
+| 游戏 | 实机内容 | 试玩 |
 | --- | --- | --- |
-| [萤绒物语](https://www.taptap.cn/app/1180967) | IAA 合成塔防 · 策略养成 | TapTap 已上线；微信小程序备案审核中 |
-| [一城起三国](https://tan079668-crypto.github.io/cloudloom-games/#games) | IAA 三国经营 · 五将策略 | TapTap 审核中；Android 0.11.1 正常版 APK（约 74.2MB）可下载；优化后计划上线微信小程序 |
+| [这BOSS我养的](https://tan079668-crypto.github.io/cloudloom-games/#video-hiss) | 反弹火箭、拆装武器、哈气暴走、猫叫叠音和支线连撞 | [Android 0.9.16 试玩 APK](https://github.com/tan079668-crypto/cloudloom-games/releases/download/hiss-v0.9.16/Hiss-0.9.16.apk) |
+| [一城起三国](https://tan079668-crypto.github.io/cloudloom-games/#video-yicheng) | 从收取木材和扩建主城，到工匠调度、兵营升级、战法合击与五将出征 | [Android 0.11.1 正常版 APK](https://github.com/tan079668-crypto/cloudloom-games/releases/download/v0.11.1-android/yicheng-0.11.1-normal.apk) |
+| [萤绒物语](https://tan079668-crypto.github.io/cloudloom-games/#video-yingrong) | 灯蕨林第 4 关，从合成升星、寄生反攻、变异选择到守住六波怪潮 | [TapTap 官方试玩](https://www.taptap.cn/app/1180967) |
 
-## 页面内容
+《这BOSS我养的》支持离线游玩。试玩版广告为模拟体验，公网排行榜与晒猫服务暂未开放。[查看版本说明与文件校验值](https://github.com/tan079668-crypto/cloudloom-games/releases/tag/hiss-v0.9.16)。
 
-- **游戏作品**：两作可切换实机截图、玩法亮点与数值摘要；《一城起三国》突出从 12 级小城到 128 级大城、150 级主城上限的成长，以及五将四兵、实时战斗与数值系统。
-- **玩法与数值讲解**：两支带自然中文配音和中文字幕的讲解视频（`assets/videos/`）。
-- **从想法到上线**：ChatGPT 6.3 Astra 协作流程、Unity / 多引擎、IAA 广告接入与平台上架。
-- **关于我们**：Studio 简介与飞书作品集。
+《一城起三国》视频含 0.12 系列开发版的城建和战斗画面，部分界面与公开下载版有差异。
 
-## 目录
+## 网站
 
-```text
-index.html          官网首页
-style.css / site.js 视觉与交互（两套截图画廊共用一个放大预览）
-assets/             原创图标、实机截图、字体、讲解视频
-```
+官网由 GitHub Pages 托管。三支短片均使用实际游戏运行画面，配有中文解说、游戏声和字幕。点击章节可以跳到对应的操作。实机截图支持触屏滑动和方向键翻页。
 
-《一城起三国》Android 0.11.1 正常版 APK（约 74.2MB，通用包）通过 GitHub Release 直链提供，不纳入本站仓库。本站包含官网素材与讲解视频，不含工程源码、后台配置、密钥或用户数据。品牌图形与游戏素材仅用于云中造梦作品展示，未授权第三方复用。
+`index.html`、`style.css` 和 `site.js` 为静态页面。游戏图标、截图、字体和短片分别存放在 `assets/` 及 `assets/videos/`。安卓安装包通过 GitHub Releases 提供。
+
+游戏素材与品牌图形仅用于云中造梦作品展示。字体授权见 `assets/OFL.txt` 与 `assets/OFL-Bloom.txt`。
