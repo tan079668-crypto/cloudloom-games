@@ -89,6 +89,7 @@ html:not(.enhanced) .try{margin-top:22px}
 .try span,.note{color:var(--muted);font-size:.87rem}
 .button{background:var(--blue);color:white;box-shadow:0 5px 14px #1a4ac026}
 .button:hover{background:#103783}
+.archive{color:var(--blue);text-decoration:underline;text-underline-offset:3px}.downloads .archive{color:#fff}.archive:hover{text-decoration-thickness:2px}
 .note{margin:12px 0 0;line-height:1.8}
 .shots{justify-content:space-between;margin:24px 0 9px}
 .shots h3{gap:8px;font-size:.95rem}
